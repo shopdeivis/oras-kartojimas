@@ -19,5 +19,19 @@ else
   echo "❌ 16: laukta Šilta, gauta $GAUTA"
   KLAIDA=$((KLAIDA + 1))
 fi
- 
-echo "Ribų patikros pavyko"
+
+KODAS=0
+./oras.sh || KODAS=$?
+if [[ $KODAS -eq 2 ]]; then
+  echo "✅ be argumento: kodas $KODAS"
+else
+  echo "❌ be argumento: laukata 2, gauta $KODAS"
+  KLAIDA=$((KLAIDA + 1))
+fi
+
+if [[ $KLAIDA -eq 0 ]]; then
+  echo "Ribų patikros pavyko"
+  exit 0
+else
+  exit 1
+fi
