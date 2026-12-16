@@ -20,3 +20,8 @@ jobs:
         run: ./ribu-testas.sh
         working-directory: failai
 
+  diegimas:
+    needs: [testai, ribu-testai]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Diegimas atliktas"
