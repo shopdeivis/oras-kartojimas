@@ -1,6 +1,8 @@
 name: Oro testai
-on: push
-
+on:
+  push:
+  pull_request:
+  
 jobs:
   testai:
     runs-on: ubuntu-latest
@@ -9,3 +11,9 @@ jobs:
       - name: Paleisti testą
         run: ./oras-testas.sh
         working-directory: failai
+
+  ribu-testai:
+    runs-on: ubuntu-latest
+    steps:
+      # TODO: parsisiųsk repozitorijos failus
+      # TODO: paleisk ./ribu-testas.sh iš aplanko failai
