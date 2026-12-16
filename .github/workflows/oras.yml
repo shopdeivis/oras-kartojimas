@@ -12,8 +12,3 @@ jobs:
         run: ./oras-testas.sh
         working-directory: failai
 
-  ribu-testai:
-    runs-on: ubuntu-latest
-    steps:
-      # TODO: parsisiųsk repozitorijos failus
-      # TODO: paleisk ./ribu-testas.sh iš aplanko failai
